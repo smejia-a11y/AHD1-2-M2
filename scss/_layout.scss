@@ -1,0 +1,70 @@
+body{
+    background-color: $color-fondo;
+    margin: 0px;
+    
+}
+.header{
+    @include flex-center;
+    background-color: $color-primario;
+    margin: 0px;  
+
+}
+.footer{
+    @include flex-center;
+    background-color: $color-primario;
+    padding: 15px;
+
+}
+.contenedor{
+    margin: 20px;
+}
+h2{
+    @include flex-center;
+    color: $color-texto;
+}
+.grid-bebidasFrias{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    @include responsive(1024px){
+        grid-template-columns: repeat(2, 1fr);
+    }
+    @include responsive(600px){
+        grid-template-columns: 1fr;
+    }
+}
+.grid-bebidasCalientes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+       @include responsive(1024px){
+        grid-template-columns: repeat(2, 1fr);
+    }
+    @include responsive(600px){
+        grid-template-columns: 1fr;
+    }
+}
+.grid-acompañamientos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+      @include responsive(1024px){
+        grid-template-columns: repeat(2, 1fr);
+    }
+    @include responsive(600px){
+        grid-template-columns: 1fr;
+    }
+}
+.card{
+    background-color: $color-terciario;
+    padding: 20px;
+    border-radius: 10px;;
+    text-align: center;
+    
+}
+button{
+    @include boton;
+
+}

@@ -1,0 +1,97 @@
+<!-- 
+ AHD1 - Actividad 3 / 4 hrs
+
+ ELABORAR UN SITIO WEB PARA UNA CAFETERÍA
+
+ - Página principal, menú, contacto
+ - Diseño adaptable (móvil, tablet, desktop)
+ - Uso de Grid para menú de productos
+ - SASS para colores, tipografía y mixins reutilizables
+
+ - Despeglar en github
+ 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>BARU BREW</h1>
+    </header>
+
+    <main class="contenedor">
+        <h2>Bebidas Frias</h2>
+        <section class="grid-bebidasFrias">
+            
+            <div class="card">
+                <img src="img/frappe.jfif" alt="">
+                <h3>Frappé <span>Q.20.00</span></h3>
+                <button onclick="agregar('Frappé')">Agregar</button>
+            </div>
+            <div class="card">
+                <img src="img/mocha-frappe.jfif" alt="">
+                <h3>Mocha Frappé <span>Q.22.00</span></h3>
+                <button>Agregar</button>
+            </div>
+            <div class="card">
+                <img src="img/espreso-tonic1.jpg" alt="">
+                <h3>Espresso Tonic <span>Q.25.00</span></h3>
+                <button>Agregar</button>
+            </div>            
+        </section>
+
+        <h2>Bebidas Calientes</h2>
+        <section class="grid-bebidasCalientes">
+            
+            <div class="card">
+                <img src="img/americano.jpg" alt="">
+                <h3>Americano <span>Q.18.00</span></h3>
+                <button>Agregar</button>
+            </div>
+            <div class="card">
+                <img src="img/capuccino.jpg" alt="">
+                <h3>Cappuccino <span>Q.20.00</span></h3>
+                <button>Agregar</button>
+            </div>
+            <div class="card">
+                <img src="img/latte.jpeg" alt="">
+                <h3>Latte <span>Q.18.00</span></h3>
+                <button>Agregar</button>
+            </div>
+        </section>
+
+        <h2>Acompañamientos</h2>
+        <section class="grid-acompañamientos">
+            
+            <div class="card">
+                <img src="img/sandwich-pavo.jpeg" alt="">
+                <h3>Sandwich de pavo <span>Q.20.00</span></h3>
+                <button>Agregar</button>
+
+            </div>
+            <div class="card">
+                <img src="img/croissant.png" alt="">
+                <h3>Croissant <span>Q.12.00</span></h3>
+                <button>Agregar</button>
+            </div>
+            <div class="card">
+                <img src="img/donas.jfif" alt="">
+                <h3>Donas <span>Q.10.00</span></h3>
+                <button>agregar</button>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">2026 Cafeteria baru_brew@gmail.com</footer>
+
+    <script src="JS/app.js"></script>
+
+    
+</body>
+</html>

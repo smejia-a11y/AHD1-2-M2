@@ -1,0 +1,102 @@
+@charset "UTF-8";
+body {
+  background-color: #813918;
+  margin: 0px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #CEBF38;
+  margin: 0px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #CEBF38;
+  padding: 15px;
+}
+
+.contenedor {
+  margin: 20px;
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.grid-bebidasFrias {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 1024px) {
+  .grid-bebidasFrias {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .grid-bebidasFrias {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid-bebidasCalientes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 1024px) {
+  .grid-bebidasCalientes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .grid-bebidasCalientes {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid-acompañamientos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 1024px) {
+  .grid-acompañamientos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .grid-acompañamientos {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background-color: #E79F7E;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+button {
+  background-color: #813918;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover {
+  background-color: rgba(255, 72, 0, 0.4392156863);
+}
+
+/*# sourceMappingURL=styles.css.map */
